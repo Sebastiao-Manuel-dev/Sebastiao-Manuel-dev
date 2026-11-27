@@ -12,23 +12,23 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About Me
 
-Sou **Sebastião Manuel**, **Desenvolvedor Fullstack** de **Luanda, Angola**.
-Desenvolvo sites e sistemas, e aprendo a recriar desafios para dominar na prática.
+I'm **Sebastião Manuel**, **Fullstack Developer** from **Luanda, Angola**.
+I build websites and systems, and I learn by recreating challenges from scratch.
 
-- 🌐 **Web e APIs:** Front-end com **Angular, Bootstrap** e back-end com **Express.js / Node.js**
-- 🗃️ **Bancos de Dados:** **MySQL e SQL Server**
-- 🛠️ **Ferramentas de trabalho:** **VS Code, Visual Studio, Git e GitHub**
-- 🎮 **Jogos:** Crio jogos no **GDevelop** com **ações e comportamentos**
-- 🌱 **Aprofundando agora:** Tailwind CSS, Python, Node.js, Express, C# e C
-- ⚡ **Eu gosto de recriar desafios do zero** — é assim que eu realmente aprendo.
+- 🌐 **Web & APIs:** Front-end with **Angular, Bootstrap** and back-end with **Express.js / Node.js**
+- 🗃️ **Databases:** **MySQL and SQL Server**
+- 🛠️ **Tools:** **VS Code, Visual Studio, Git and GitHub**
+- 🎮 **Games:** I create games in **GDevelop** with actions and behaviors
+- 🌱 **Currently learning:** Tailwind CSS, Python, Node.js, Express, C# and C
+- ⚡ **I like to recreate challenges from scratch** — that's how I really learn.
 
 ---
 
-## 🛠️ Conjunto de tecnologias
+## 🛠️ Tech Stack
 
-### Linguagens
+### Languages
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -36,13 +36,13 @@ Desenvolvo sites e sistemas, e aprendo a recriar desafios para dominar na práti
   </a>
 </p>
 
-**Meu nível:**
+**My level:**
 
-- **Domino:** Angular, HTML5, CSS3, Bootstrap, Git
-- **Intermediário:** TypeScript, JavaScript
-- **Noções básicas:** Python, C#, C
+- **Proficient:** Angular, HTML5, CSS3, Bootstrap, Git
+- **Intermediate:** TypeScript, JavaScript
+- **Basics:** Python, C#, C
 
-### Front-end, Mobile e Desktop
+### Front-end, Mobile and Desktop
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -50,7 +50,7 @@ Desenvolvo sites e sistemas, e aprendo a recriar desafios para dominar na práti
   </a>
 </p>
 
-### Backend e APIs
+### Backend & APIs
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -58,7 +58,7 @@ Desenvolvo sites e sistemas, e aprendo a recriar desafios para dominar na práti
   </a>
 </p>
 
-### Bancos de dados
+### Databases
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -67,17 +67,17 @@ Desenvolvo sites e sistemas, e aprendo a recriar desafios para dominar na práti
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="SQL Server" />
 </p>
 
-**Trabalho com:** MySQL e SQL Server.
+**I work with:** MySQL and SQL Server.
 
-### Jogos e Game Dev
+### Games & Game Dev
 
 <p align="left">
   <img src="https://img.shields.io/badge/GDevelop-9147FF?style=for-the-badge&logo=gdevelop&logoColor=white" />
 </p>
 
-**Crio jogos no GDevelop** com ações, eventos e comportamentos - como jogos de plataforma, coleta de moedas e física.
+**I create games in GDevelop** with actions, events and behaviors - like platform games, coin collection and physics.
 
-### Ferramentas e plataformas
+### Tools & Platforms
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -85,39 +85,11 @@ Desenvolvo sites e sistemas, e aprendo a recriar desafios para dominar na práti
   </a>
 </p>
 
-**Trabalho com:** VS Code, Visual Studio, Git e GitHub.
+**I work with:** VS Code, Visual Studio, Git and GitHub.
 
 ---
 
-## 🛒 Sistema de Vendas
-
-### 📌 Projeto Fixado | 🚧 Em construção
-
-> 🚧 **Em construção - Já está a funcionar, mas ainda faltam algumas funcionalidades.**
-> Estou a construir e a melhorar todos os dias.
-
-Sistema de vendas completo, com 10 módulos:
-
-1. 📊 Dashboard
-2. 🛒 PDV
-3. 👥 Gestão de Funcionários
-4. 📦 Gestão de Produtos
-5. 🧾 Histórico de Faturas
-6. 🔒 Segurança e Privacidade
-7. 💰 Balanço Financeiro
-8. 📤 Saídas de Stock
-9. ✅ Aprovar Contas
-10. 🔔 Notificações
-
-**Módulo 10 - Notificações:**
-- 🔔 Alerta de stock baixo quando o produto está a acabar
-- 💰 Aviso de venda nova
-- ⏰ Aviso de dívida / pagamento em atraso
-- 📦 Aviso de produto a expirar
-
----
-
-## 📊 Estatísticas do GitHub
+## 📊 GitHub Stats
 
 <div align="center">
   <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api?username=Sebastiao-Manuel-dev&show_icons=true&theme=dark&hide_border=true" /></a>
@@ -126,7 +98,7 @@ Sistema de vendas completo, com 10 módulos:
 
 ---
 
-## 🤝 Conecte-se comigo
+## 🤝 Connect With Me
 
 <div align="center">
   <a href="mailto:sebastiaomanuel414@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
