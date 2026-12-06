@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=180&section=header&text=Sebastião%20Manuel&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Luanda,%20Angola%20•%20Software%20Developer&descAlignY=58&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=180&section=header&text=Sebastião%20Manuel&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38& Júnior20Angola%20•%20Software%20Developer&descAlignY=58&descAlign=50" />
 </div>
 
 <div align="center">
@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Sebastião Manuel**, **Fullstack Developer** from **Luanda, Angola**.
+I'm **Sebastião Manuel**, **Desenvolvedor Full-Stack Júnior ** from **Luanda, Angola**.
 I build websites and systems, and I learn by recreating challenges from scratch.
 
 - 🌐 **Web & APIs:** Front-end with **Angular, Bootstrap** and back-end with **Express.js / Node.js**
