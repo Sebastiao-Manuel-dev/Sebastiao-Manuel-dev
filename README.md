@@ -42,7 +42,7 @@ I build websites and systems, and I learn by recreating challenges from scratch.
 - **Intermediate:** TypeScript, JavaScript
 - **Basics:** Python, C#, C
 
-### Front-end, Mobile and Desktop
+### Front-end
 
 <p align="left">
   <a href="https://skillicons.dev">
