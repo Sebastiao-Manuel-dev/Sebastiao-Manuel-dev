@@ -1,20 +1,19 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=180&section=header&text=Sebastião%20Manuel&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Luanda,%20Angola%20•%20Junior%20Fullstack%20Developer&descAlignY=58&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=180&section=header&text=Sebastião%20Manuel&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Luanda,%20Angola%20•%20Desenvolvedor%20Web%20Fullstack%20Júnior&descAlignY=58&descAlign=50" />
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Junior+Fullstack+Developer;Angular+%7C+Express.js+%7C+SQL;Always+learning%2C+Always+building" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Desenvolvedor+Web+Fullstack+Júnior;Angular+%7C+Node.js+%7C+Express+%7C+SQL;Always+learning%2C+Always+building" alt="Typing SVG" /></a>
 </div>
 
 <p align="center">
-  <i>"Always learning, Always building"</i>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Sebastião Manuel**, **Junior Fullstack Developer** from **Luanda, Angola**.
+I'm **Sebastião Manuel**, **Desenvolvedor Web Fullstack Júnior** from **Luanda, Angola**.
 I build websites and systems, and I learn by recreating challenges from scratch.
 
 - 🌐 **Web & APIs:** Front-end with **Angular, Bootstrap** and back-end with **Express.js / Node.js**
