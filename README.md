@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=180&section=header&text=Sebastião%20Manuel&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38& Júnior20Angola%20•%20Software%20Developer&descAlignY=58&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=180&section=header&text=Sebastião%20Manuel&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Luanda,%20Angola%20•%20Junior%20Full-Stack%20Web%20Developer&descAlignY=58&descAlign=50" />
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Fullstack+%26+Software+Developer;Angular+%7C+Express.js+%7C+SQL;Always+learning%2C+Always+building" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Junior+Full-Stack+Web+Developer;Angular+%7C+Express.js+%7C+SQL;Always+learning%2C+Always+building" alt="Typing SVG" /></a>
 </div>
 
 <p align="center">
-  <i>"Always learning, Always building"</i>
+
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Sebastião Manuel**, **Desenvolvedor Full-Stack Júnior ** from **Luanda, Angola**.
+I'm **Sebastião Manuel**, **Junior Full-Stack Web Developer** from **Luanda, Angola**.
 I build websites and systems, and I learn by recreating challenges from scratch.
 
 - 🌐 **Web & APIs:** Front-end with **Angular, Bootstrap** and back-end with **Express.js / Node.js**
@@ -93,7 +93,16 @@ I build websites and systems, and I learn by recreating challenges from scratch.
 
 <div align="center">
   <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api?username=Sebastiao-Manuel-dev&show_icons=true&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastiao-Manuel-dev&layout=compact&theme=dark&hide_border=true" /></a>
+  <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastiao-Manuel-dev&layout=compact&theme=dark&hide_border=true&langs_count=6" /></a>
+</div>
+
+---
+
+## 🔥 Most Popular Repositories
+
+<div align="center">
+  <a href="https://github.com/Sebastiao-Manuel-dev/sistema-gestao-cantina"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sebastiao-Manuel-dev&repo=sistema-gestao-cantina&theme=dark&hide_border=true&show_owner=true" /></a>
+  <a href="https://github.com/Sebastiao-Manuel-dev/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sebastiao-Manuel-dev&repo=Sebastiao-Manuel-dev&theme=dark&hide_border=true&show_owner=true" /></a>
 </div>
 
 ---
