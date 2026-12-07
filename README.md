@@ -89,26 +89,6 @@ I build websites and systems, and I learn by recreating challenges from scratch.
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api?username=Sebastiao-Manuel-dev&show_icons=true&theme=dark&hide_border=true" /></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastiao-Manuel-dev&layout=compact&theme=dark&hide_border=true&langs_count=6" /></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Sebastiao-Manuel-dev&theme=dark&hide_border=true" /></a>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sebastiao-Manuel-dev&theme=github-dark&hide_border=true&custom_title=Sebastiao%20Manuel%27s%20Contribution%20Graph" />
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -118,26 +98,7 @@ I build websites and systems, and I learn by recreating challenges from scratch.
   <br/>
   📩 Email: sebastiaomanuel414@gmail.com<br/>
   📱 WhatsApp: +244 976 15 38 37<br/>
-  <a href="https://github.com/Sebastiao-Manuel-dev"><img src="https://komarev.com/ghpvc/?username=Sebastiao-Manuel-dev&color=blue" /></a>
 </div>
-
----
-
-## 📌 Atividade de Contribuição - Meus Repositórios
-
-> Foram criadas 3 alterações em 2 repositórios. Só os meus, não do Flávio.
-
-<div align="center">
-  <a href="https://github.com/Sebastiao-Manuel-dev/sistema-gestao-cantina"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sebastiao-Manuel-dev&repo=sistema-gestao-cantina&theme=dark&hide_border=true&show_owner=true" /></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/Sebastiao-Manuel-dev/Sebastiao-Manuel-dev"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sebastiao-Manuel-dev&repo=Sebastiao-Manuel-dev&theme=dark&hide_border=true&show_owner=true" /></a>
-</div>
-
-- **Sebastiao-Manuel-dev / sistema-gestao-cantina** - 2 commits
-- **Sebastiao-Manuel-dev / Sebastiao-Manuel-dev** - 1 commit
-- **Total: 3 commits em 2 repositórios**
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:0B3D91&height=120&section=footer" />
